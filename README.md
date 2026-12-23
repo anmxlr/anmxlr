@@ -1,6 +1,6 @@
 ### anmol raj
 
-iit bombay '28. small models, on your device. no cloud.
+iitb'28. building SLMs, and harness for better future. 
 
 **[wispr-broke](https://github.com/anmxlr/wispr-broke)** — free on-device dictation. models i fine-tuned cleans your transcript in ~55ms, no system prompt. nothing leaves your machine.
 
